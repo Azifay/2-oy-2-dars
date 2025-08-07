@@ -1,0 +1,27 @@
+body{
+    background-color:rgb(47, 84, 84);
+}
+h1{
+    color: white;
+    background-color:rgb(60, 1, 1);
+    text-align: center;
+    width: 500px;
+    margin: auto;
+    font-size: 48px;
+}
+.box{
+   background-color: black; 
+  
+   border: 5px solid red;
+   width: 750px;
+   margin: auto;
+   padding: 10px;
+height: auto;
+
+}
+.box_2{
+    background-color:aqua;
+    width: 670px;
+    margin: auto;
+    padding: 10px 20px;
+}
